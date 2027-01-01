@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Require Go 1.25 or newer for the updated dependencies; CI and nightly use the minimum from `go.mod`. No signing wire-format changes.
+
 - Initial release: full-parity Go port of `nktkas/hyperliquid`.
 - `info`: 33 read-only endpoints (market, user, vault, staking, misc).
 - `exchange`: ~30 signed actions covering trading, transfers, account, validator, multi-sig.
