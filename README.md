@@ -12,7 +12,7 @@ Pre-1.0. The Info, Exchange, and WebSocket clients are feature-complete with ful
 go get github.com/wezzcoetzee/hyperliquid-go
 ```
 
-Requires Go 1.24+.
+Requires Go 1.25+.
 
 ## Quickstart
 
